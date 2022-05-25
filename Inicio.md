@@ -4,7 +4,7 @@ Los creadores del proyecto son Alejandra Contreras, Sebastián Plazas y Dafne Ca
 
 El proyecto busca analizar la tasa de accidentalidad automovilística en la ciudad de Nueva York, esto lo realizamos mediante la relación de cuatro bases de datos tomadas del Departamento de la Policía de Nueva York y del censo oficial de la ciudad.
 
-Si te interesa saber más acerca del proyecto puedes consultar la siguiente documentación:https://uredu-my.sharepoint.com/:b:/g/personal/dafne_castellanos_urosario_edu_co/EfJR52fkKJBDqSecrgbjhhMBLJJHqO23ZD_cBcZ-V12GoQ?e=b2bOzV
+Si te interesa saber más acerca del proyecto puedes consultar la siguiente documentación: https://uredu-my.sharepoint.com/:b:/g/personal/dafne_castellanos_urosario_edu_co/EZRS8FhyqtZDkZTTZgcU984BKj9IjP77Wc3tZPaN4FpGTQ?e=Olgmgw
 
 En ella vas a encontrar:
 
