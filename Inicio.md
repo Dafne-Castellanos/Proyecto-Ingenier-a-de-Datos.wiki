@@ -4,18 +4,24 @@ Los creadores del proyecto son Alejandra Contreras, Sebastián Plazas y Dafne Ca
 
 El proyecto busca analizar la tasa de accidentalidad automovilística en la ciudad de Nueva York, esto lo realizamos mediante la relación de cuatro bases de datos tomadas del Departamento de la Policía de Nueva York y del censo oficial de la ciudad.
 
-Si te interesa saber más acerca del proyecto puedes consultar la siguiente documentación:https://uredu-my.sharepoint.com/:b:/g/personal/dafne_castellanos_urosario_edu_co/ERBjlKHI8UlDpEeZw5bp6kABxiTvXHvj1lcvH44bNBrGyQ?e=CYbbgy
+Si te interesa saber más acerca del proyecto puedes consultar la siguiente documentación:https://uredu-my.sharepoint.com/:b:/g/personal/dafne_castellanos_urosario_edu_co/EfJR52fkKJBDqSecrgbjhhMBLJJHqO23ZD_cBcZ-V12GoQ?e=b2bOzV
 
 En ella vas a encontrar:
 
-1. Generalidades del proyecto
-2. Casos de estudios – Contexto del Proyecto
-3. Reglas de negocio
-4. Base de datos - Descripción de las columnas
-5. Diagrama Entidad Relación
-6. Diagrama Relacional Normalizado
-7. Base de Datos COLLISION_BD en PostgreSQL
-8. Conexión a Python
+Generalidades
+Caso de análisis
+Reglas de negocio
+Base de datos - Descripción de las columnas
+Diagrama Entidad Relación 
+Diagrama Relacional (Sin normalizar)
+Diagrama Relacional Normalizado 
+Limpieza de los Datos 
+Base de Datos COLLISION_BD en PostgreSQL
+Conexión a Python 
+Preliminares a Dash
+Implementación Dash
+Discusión y análisis
+Conclusiones
 
 Si deseas ponerte en contacto con alguno de los creadores, sus correos son:
 
