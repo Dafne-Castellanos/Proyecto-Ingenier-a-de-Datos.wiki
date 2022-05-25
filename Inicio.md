@@ -8,20 +8,20 @@ Si te interesa saber más acerca del proyecto puedes consultar la siguiente docu
 
 En ella vas a encontrar:
 
-Generalidades
-Caso de análisis
-Reglas de negocio
-Base de datos - Descripción de las columnas
-Diagrama Entidad Relación 
-Diagrama Relacional (Sin normalizar)
-Diagrama Relacional Normalizado 
-Limpieza de los Datos 
-Base de Datos COLLISION_BD en PostgreSQL
-Conexión a Python 
-Preliminares a Dash
-Implementación Dash
-Discusión y análisis
-Conclusiones
+1. Generalidades
+2. Caso de análisis
+3. Reglas de negocio
+4. Base de datos - Descripción de las columnas
+5. Diagrama Entidad Relación 
+6. Diagrama Relacional (Sin normalizar)
+7. Diagrama Relacional Normalizado 
+8. Limpieza de los Datos 
+9. Base de Datos COLLISION_BD en PostgreSQL
+10. Conexión a Python 
+11. Preliminares a Dash
+12. Implementación Dash
+13. Discusión y análisis
+14. Conclusiones
 
 Si deseas ponerte en contacto con alguno de los creadores, sus correos son:
 
